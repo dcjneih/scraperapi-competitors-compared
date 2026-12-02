@@ -202,6 +202,18 @@ The weak spot: Google success dropped to 63.3% in testing — a meaningful gap f
 
 ---
 
+**8. Firecrawl: Web Search, Scraping and Data Providers for AI Agents**
+
+For teams building AI agents, Firecrawl offers a web data API. Firecrawl `/search` finds pages on the live web, `/scrape` turns a URL into clean Markdown, JSON or a screenshot, and `/interact` clicks, fills in forms and works through dynamic pages in a browser. `/crawl` and `/map` cover whole sites, and PDFs are parsed as part of a scrape. The core is [open source](https://github.com/firecrawl/firecrawl), and it ships with SDKs, a CLI and an MCP server.
+
+Some answers live with a data provider rather than on a web page, like company filings, court records or research papers. [Firecrawl Alexandria](https://alexandria.firecrawl.dev/?utm_source=scraperapi-competitors-compared&utm_medium=integration) is a library of those providers that agents call with the same Firecrawl account and API key, on a team with Firecrawl Alexandria enabled. Finding a tool is free, and each call is charged at its listed price in Firecrawl credits.
+
+Pricing is per request in Firecrawl credits. A scrape costs 1 per page, a search costs 2 per 10 results, and JSON output adds 4 per page. The free plan needs no credit card. Paid plans start with Hobby at **$19/month**, or $16/month billed annually, then $99/month (Standard), $399/month (Growth) and $749/month (Scale), and every paid plan can add pay-as-you-go credits. The [Firecrawl pricing page](https://www.firecrawl.dev/pricing?utm_source=scraperapi-competitors-compared&utm_medium=integration) lists what each plan includes.
+
+**Best for:** Teams building AI agents that need web search, clean Markdown or JSON from a page, and data from Firecrawl Alexandria providers through one API.
+
+---
+
 **ScraperAPI vs. Competitors: The Head-to-Head Tables**
 
 **Basic HTML Scraping (~$300/month tier):**
